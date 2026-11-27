@@ -1,7 +1,13 @@
 # Mytradingview
 
-Behavioral recreation of TradingView, developed in staged, testable modules.
+Behavioral recreation of TradingView (live chart, watchlist, drawing tools, indicators, alerts), developed in staged, testable modules.
 
 ## Status
 
-Project setup is in progress. See [PROJECT.md](PROJECT.md) for the current status.
+Phase 0 (repository setup) is done. See [PROJECT.md](PROJECT.md) for the current status.
+
+## Layout
+
+- `docs/` - analysis and design documents
+- `src/` - application code
+- `screenshots/` - reference images and test results
